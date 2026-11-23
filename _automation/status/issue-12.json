@@ -1,0 +1,27 @@
+{
+ "number": 12,
+ "ok": true,
+ "final": false,
+ "live": null,
+ "problems": [],
+ "dropped": [
+  {
+   "headline": "베를린패키징·크레아토스, 펜타워즈 2026 헤어케어 부문 은상",
+   "reason": "no verifiable photo"
+  }
+ ],
+ "items": 5,
+ "photos": 5,
+ "checked_at": "2026-11-23T04:18:02.926118+00:00",
+ "entry": {
+  "number": 12,
+  "date_range": "2026.11.17~11.23",
+  "newsletter_path": "newsletter-12.html",
+  "regulation_path": "regulation-12.html",
+  "newsletter_items": 5,
+  "photo_count": 5,
+  "regulation_current": 5,
+  "regulation_future": 5,
+  "masthead_title": "플라스틱 수출길은 막히고, 리필 실험실은 열리다"
+ }
+}

@@ -108,5 +108,16 @@
     "regulation_current": 5,
     "regulation_future": 5,
     "masthead_title": "전시는 몰리고, 수출금지는 코앞으로"
+  },
+  {
+    "number": 12,
+    "date_range": "2026.11.17~11.23",
+    "newsletter_path": "newsletter-12.html",
+    "regulation_path": "regulation-12.html",
+    "newsletter_items": 5,
+    "photo_count": 5,
+    "regulation_current": 5,
+    "regulation_future": 5,
+    "masthead_title": "플라스틱 수출길은 막히고, 리필 실험실은 열리다"
   }
 ]
