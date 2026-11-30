@@ -6,25 +6,6 @@
  "reg_section_title": "수출은 막혔는데, 재활용은 못 따라간다",
  "newsletter_items": [
   {
-   "is_reg": false,
-   "flag": "🇮🇳",
-   "region": "인도",
-   "headline": "CPHI·PMEC 인디아 2026, 의약품·포장 전문인력 5만 명 결집",
-   "url": "https://www.indianpharmapost.com/news/cphi-india-pmec-india-2026-to-bring-50000-pharma-professionals-together-22274",
-   "date": "2026-11-24",
-   "source": "Indian Pharma Post",
-   "img": "",
-   "tags": [
-    "인도",
-    "S3상용",
-    "기술혁신",
-    "업계공인"
-   ],
-   "body": "11월 24일부터 26일까지 인도 델리 인근 그레이터노이다 IEML에서 제약 설비·포장 전시회 PMEC 인디아가 열렸다. 드와르카 IICC에서 열린 CPHI 인디아와 함께 양 전시회에는 5만 명 이상의 제약·포장 전문인력이 참가할 것으로 전망됐으며, PMEC 전시 구성에는 완제의약품 포장·충전 설비가 포함됐다.",
-   "insight": "그래서— 포장기업들이 완제의약품 설비 전시장에서 화장품·생활용품까지 아우르는 충전·포장 라인 수요를 함께 잡고 있다.",
-   "event_date": "2026-11-24"
-  },
-  {
    "is_reg": true,
    "flag": "🇪🇺",
    "region": "유럽",
@@ -32,7 +13,7 @@
    "url": "https://bioplasticsnews.com/2026/11/27/europe-recycled-plastics-two-million-tonne-shortfall-2030",
    "date": "2026-11-27",
    "source": "Bioplastics News",
-   "img": "",
+   "img": "https://i0.wp.com/bioplasticsnews.com/wp-content/uploads/2023/02/plastic-pellets.jpeg?fit=1200%2C720&ssl=1",
    "tags": [
     "유럽",
     "S3상용",
@@ -51,7 +32,7 @@
    "url": "https://opinion.lawmaking.go.kr/gcom/admpp/46884",
    "date": "2026-11-25",
    "source": "국민참여입법센터",
-   "img": "",
+   "img": "https://opinion.lawmaking.go.kr/static/images/banner_assembly.png",
    "tags": [
     "한국",
     "S3상용",
@@ -60,7 +41,28 @@
    ],
    "body": "기후에너지환경부가 10월 16일 입법예고한 「제품의 포장재질·포장방법에 관한 기준 등에 관한 규칙」 개정안의 의견 제출 기한이 11월 25일로 마감됐다. 개정안은 올해 7월 개정된 자원재활용법 제9조의5에 따라 한국환경공단 산하에 '제품포장관리지원센터'를 설치·운영할 법적 근거를 담았으며, 센터는 2027년 1월부터 시행된다.",
    "insight": "그래서— 포장검사·과대포장 규제를 상담해줄 창구가 법적 근거를 갖추면서, 국내 기업의 포장재 컨설팅 수요도 한 단계 조직화될 전망이다.",
-   "event_date": "2026-11-25"
+   "event_date": "2026-11-25",
+   "source_published": null
+  },
+  {
+   "is_reg": false,
+   "flag": "🇮🇳",
+   "region": "인도",
+   "headline": "CPHI·PMEC 인디아 2026, 의약품·포장 전문인력 5만 명 결집",
+   "url": "https://www.indianpharmapost.com/news/cphi-india-pmec-india-2026-to-bring-50000-pharma-professionals-together-22274",
+   "date": "2026-11-24",
+   "source": "Indian Pharma Post",
+   "img": "https://www.indianpharmapost.com/public/uploads/news/2026/10/22274/CPHI_Crowd_.jpg",
+   "tags": [
+    "인도",
+    "S3상용",
+    "기술혁신",
+    "업계공인"
+   ],
+   "body": "11월 24일부터 26일까지 인도 델리 인근 그레이터노이다 IEML에서 제약 설비·포장 전시회 PMEC 인디아가 열렸다. 드와르카 IICC에서 열린 CPHI 인디아와 함께 양 전시회에는 5만 명 이상의 제약·포장 전문인력이 참가할 것으로 전망됐으며, PMEC 전시 구성에는 완제의약품 포장·충전 설비가 포함됐다.",
+   "insight": "그래서— 포장기업들이 완제의약품 설비 전시장에서 화장품·생활용품까지 아우르는 충전·포장 라인 수요를 함께 잡고 있다.",
+   "event_date": "2026-11-24",
+   "source_published": null
   }
  ],
  "regulation_current": [

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>포장재 인텔리전스 13호</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #FAF8F4; --ink: #17191D; --ink-soft: #4A4D55; --slate: #6B6F7B;
+  --accent: #1B4FE0; --accent-soft: #EEF2FF; --accent-line: #C9D6FB;
+  --line: #E6E4DC; --card: #FFFFFF;
+  --tag-neutral: #5B5F69; --tag-neutral-line: #DEDCD3;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14151A; --ink: #F2F1ED; --ink-soft: #C7C6C2; --slate: #93949E;
+    --accent: #6E93FF; --accent-soft: #1B2340; --accent-line: #33417A;
+    --line: #2A2B30; --card: #1B1C22;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #14151A; --ink: #F2F1ED; --ink-soft: #C7C6C2; --slate: #93949E;
+  --accent: #6E93FF; --accent-soft: #1B2340; --accent-line: #33417A;
+  --line: #2A2B30; --card: #1B1C22;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font-family: 'IBM Plex Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; padding: 0 16px; }
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 48px 80px; }
+.masthead { padding-bottom: 28px; border-bottom: 2px solid var(--ink); margin-bottom: 32px; }
+.kicker { font-size: 12px; letter-spacing: 0.22em; font-weight: 700; color: var(--accent);
+  text-transform: uppercase; margin: 0 0 14px; }
+.masthead-title { font-family: 'Noto Serif KR', serif; font-weight: 900;
+  font-size: clamp(32px, 6vw, 46px); line-height: 1.18; letter-spacing: -0.01em;
+  margin: 0 0 18px; text-wrap: balance; }
+.meta-bar { display: flex; flex-wrap: wrap; gap: 6px 0; font-size: 13px; color: var(--slate);
+  font-variant-numeric: tabular-nums; }
+.meta-bar b { color: var(--ink); font-weight: 700; }
+.meta-bar .accent { color: var(--accent); font-weight: 700; }
+.meta-sep { margin: 0 10px; color: var(--line); }
+.summary { border: 1px solid var(--accent-line); background: var(--accent-soft);
+  border-radius: 4px; padding: 22px 24px; margin-bottom: 40px; }
+.summary-label { font-size: 13px; letter-spacing: 0.1em; font-weight: 700; color: var(--accent);
+  margin: 0 0 10px; text-transform: uppercase; }
+.summary p { margin: 0; font-size: 15.5px; line-height: 1.75; color: var(--ink); }
+.section { margin-bottom: 44px; }
+.section-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 4px;
+  border-bottom: 1px solid var(--ink); padding-bottom: 10px; }
+.section-kicker { font-size: 12px; letter-spacing: 0.16em; font-weight: 700; color: var(--accent);
+  text-transform: uppercase; white-space: nowrap; }
+.section-title { font-family: 'Noto Serif KR', serif; font-weight: 700; font-size: 20px;
+  margin: 0; color: var(--ink-soft); }
+.item-grid { display: flex; flex-direction: column; }
+.item { display: grid; grid-template-columns: 168px 1fr; gap: 20px;
+  padding: 26px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: none; }
+.item-media { width: 168px; aspect-ratio: 4 / 3; border-radius: 6px; overflow: hidden;
+  background: var(--line); border: 1px solid var(--line); }
+.item-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.item:not(:has(.item-media)) { grid-template-columns: 1fr; }
+.item-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 9px; }
+.tag { font-size: 10.5px; font-weight: 700; padding: 3px 9px; border-radius: 20px;
+  white-space: nowrap; line-height: 1.5; }
+.tag-blue { border: 1px solid var(--accent-line); color: var(--accent); }
+.tag-neutral { border: 1px solid var(--tag-neutral-line); color: var(--tag-neutral); }
+a.item-headline-link, a.item-desc-link { text-decoration: none; color: inherit; }
+.item-headline { font-family: 'Noto Serif KR', serif; font-weight: 700; font-size: 17.5px;
+  line-height: 1.34; letter-spacing: -0.005em; margin: 0 0 6px; color: var(--ink); }
+a.item-headline-link:hover .item-headline { color: var(--accent); }
+.item-meta { font-size: 12px; color: var(--slate); margin-bottom: 8px; }
+.item-desc { font-size: 14px; line-height: 1.64; color: var(--ink-soft); margin: 0 0 10px; max-width: 65ch; }
+.item-insight { border-left: 3px solid var(--accent); border-radius: 0 4px 4px 0;
+  padding: 8px 14px; font-size: 13px; line-height: 1.6; color: var(--accent); background: var(--accent-soft); }
+.footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
+  font-size: 11.5px; line-height: 1.8; color: var(--slate); }
+@media (max-width: 560px) {
+  .item { grid-template-columns: 96px 1fr; gap: 14px; }
+  .item-media { width: 96px; }
+  .item-headline { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <p class="kicker">PACKAGING INTELLIGENCE · WEEKLY</p>
+    <h1 class="masthead-title">플라스틱 폐기물 수출길 닫히자, 재활용 숙제가 쌓인다</h1>
+    <div class="meta-bar">
+      <span class="accent">13호</span><span class="meta-sep">·</span>
+      2026.11.24 &ndash; 11.30<span class="meta-sep">·</span>
+      신선 <b>3</b>건<span class="meta-sep">·</span>
+      규제 <span class="accent">2</span><span class="meta-sep">·</span>
+      사진 3
+    </div>
+  </header>
+
+  <div class="summary">
+    <p class="summary-label">AI 요약 노트</p>
+    <p>이번 주 EU는 비OECD 국가로의 플라스틱 폐기물 수출을 전면 금지하며 &#x27;폐기물 떠넘기기&#x27;에 마침표를 찍었지만, 거의 같은 시점에 나온 업계 보고서는 PPWR의 2030년 재생원료 목표를 채우기엔 유럽 내 재활용 설비가 200만 톤 가까이 부족하다고 경고했다. 수출은 막아놓고 국내 처리 능력은 못 따라가는 모순이 곧바로 드러난 셈이다. 한국에서는 포장재질·포장방법 기준 개정안의 의견수렴이 마감되며 &#x27;제품포장관리지원센터&#x27; 설치를 위한 법적 정비가 한 걸음 더 나갔고, 인도 델리 인근에서는 CPHI·PMEC 인디아가 열려 의약품·화장품 포장 설비 수요를 가늠하는 자리가 됐다.</p>
+  </div>
+
+  <section class="section">
+    <div class="section-head">
+      <span class="section-kicker">규제 레이더 · REGULATION</span>
+      <h2 class="section-title">수출은 막혔는데, 재활용은 못 따라간다</h2>
+    </div>
+    <div class="item-grid"><article class="item">
+<div class="item-media"><img src="https://i0.wp.com/bioplasticsnews.com/wp-content/uploads/2023/02/plastic-pellets.jpeg?fit=1200%2C720&amp;ssl=1" alt="" loading="lazy"></div>
+<div class="item-body">
+<div class="item-tags"><span class="tag tag-blue">유럽</span><span class="tag tag-neutral">S3상용</span><span class="tag tag-blue">지속가능</span><span class="tag tag-neutral">업계공인</span></div>
+<a class="item-headline-link" href="https://bioplasticsnews.com/2026/11/27/europe-recycled-plastics-two-million-tonne-shortfall-2030" target="_blank" rel="noopener"><h3 class="item-headline">🇪🇺 유럽 — EU, 2030년 재활용 원료 목표에 200만 톤 모자랄 판</h3></a>
+<div class="item-meta"><span class="meta-date">2026-11-27</span><span class="meta-sep"> · </span>Bioplastics News</div>
+<a class="item-desc-link" href="https://bioplasticsnews.com/2026/11/27/europe-recycled-plastics-two-million-tonne-shortfall-2030" target="_blank" rel="noopener"><p class="item-desc">유럽 재활용업계 단체 Plastics Recyclers Europe이 ICIS와 함께 낸 보고서에 따르면, 2023년 기준 EU27+3 지역의 경질 HDPE·PP 재활용 설비는 약 300곳, 연 180만 톤 규모에 그쳤다. 이 단체는 PPWR의 2030년 재생원료 함량 목표를 맞추려면 이보다 약 200만 톤 많은 HDPE·PP 재활용 설비가 추가로 필요하다고 경고했다.</p></a>
+<div class="item-insight">그래서— 법으로 못박은 재생원료 비율을 채우려면, 지금 속도로는 설비 투자가 한참 못 따라간다.</div>
+</div>
+</article><article class="item">
+<div class="item-media"><img src="https://opinion.lawmaking.go.kr/static/images/banner_assembly.png" alt="" loading="lazy"></div>
+<div class="item-body">
+<div class="item-tags"><span class="tag tag-blue">한국</span><span class="tag tag-neutral">S3상용</span><span class="tag tag-neutral">업계공인</span><span class="tag tag-blue">지속가능</span></div>
+<a class="item-headline-link" href="https://opinion.lawmaking.go.kr/gcom/admpp/46884" target="_blank" rel="noopener"><h3 class="item-headline">🇰🇷 한국 — 환경부, 포장재질·포장방법 기준 개정안 의견수렴 11월 25일 마감</h3></a>
+<div class="item-meta"><span class="meta-date">2026-11-25</span><span class="meta-sep"> · </span>국민참여입법센터</div>
+<a class="item-desc-link" href="https://opinion.lawmaking.go.kr/gcom/admpp/46884" target="_blank" rel="noopener"><p class="item-desc">기후에너지환경부가 10월 16일 입법예고한 「제품의 포장재질·포장방법에 관한 기준 등에 관한 규칙」 개정안의 의견 제출 기한이 11월 25일로 마감됐다. 개정안은 올해 7월 개정된 자원재활용법 제9조의5에 따라 한국환경공단 산하에 &#x27;제품포장관리지원센터&#x27;를 설치·운영할 법적 근거를 담았으며, 센터는 2027년 1월부터 시행된다.</p></a>
+<div class="item-insight">그래서— 포장검사·과대포장 규제를 상담해줄 창구가 법적 근거를 갖추면서, 국내 기업의 포장재 컨설팅 수요도 한 단계 조직화될 전망이다.</div>
+</div>
+</article></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <span class="section-kicker">이번 주 신호 · SIGNALS</span>
+      <h2 class="section-title">그 외 혁신 신호</h2>
+    </div>
+    <div class="item-grid"><article class="item">
+<div class="item-media"><img src="https://www.indianpharmapost.com/public/uploads/news/2026/10/22274/CPHI_Crowd_.jpg" alt="" loading="lazy"></div>
+<div class="item-body">
+<div class="item-tags"><span class="tag tag-blue">인도</span><span class="tag tag-neutral">S3상용</span><span class="tag tag-neutral">기술혁신</span><span class="tag tag-neutral">업계공인</span></div>
+<a class="item-headline-link" href="https://www.indianpharmapost.com/news/cphi-india-pmec-india-2026-to-bring-50000-pharma-professionals-together-22274" target="_blank" rel="noopener"><h3 class="item-headline">🇮🇳 인도 — CPHI·PMEC 인디아 2026, 의약품·포장 전문인력 5만 명 결집</h3></a>
+<div class="item-meta"><span class="meta-date">2026-11-24</span><span class="meta-sep"> · </span>Indian Pharma Post</div>
+<a class="item-desc-link" href="https://www.indianpharmapost.com/news/cphi-india-pmec-india-2026-to-bring-50000-pharma-professionals-together-22274" target="_blank" rel="noopener"><p class="item-desc">11월 24일부터 26일까지 인도 델리 인근 그레이터노이다 IEML에서 제약 설비·포장 전시회 PMEC 인디아가 열렸다. 드와르카 IICC에서 열린 CPHI 인디아와 함께 양 전시회에는 5만 명 이상의 제약·포장 전문인력이 참가할 것으로 전망됐으며, PMEC 전시 구성에는 완제의약품 포장·충전 설비가 포함됐다.</p></a>
+<div class="item-insight">그래서— 포장기업들이 완제의약품 설비 전시장에서 화장품·생활용품까지 아우르는 충전·포장 라인 수요를 함께 잡고 있다.</div>
+</div>
+</article></div>
+  </section>
+
+  <div class="footer">exj31 Packaging Intelligence · 구글 검색 기반 신호 수집 · 발행 지난 7일 신규 · 팩트 무손실(추측 금지)</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+ "number": 13,
+ "ok": true,
+ "final": false,
+ "live": null,
+ "problems": [],
+ "dropped": [],
+ "items": 3,
+ "photos": 3,
+ "checked_at": "2026-11-30T04:21:52.520100+00:00",
+ "entry": {
+  "number": 13,
+  "date_range": "2026.11.24~11.30",
+  "newsletter_path": "newsletter-13.html",
+  "regulation_path": "regulation-13.html",
+  "newsletter_items": 3,
+  "photo_count": 3,
+  "regulation_current": 5,
+  "regulation_future": 5,
+  "masthead_title": "플라스틱 폐기물 수출길 닫히자, 재활용 숙제가 쌓인다"
+ }
+}

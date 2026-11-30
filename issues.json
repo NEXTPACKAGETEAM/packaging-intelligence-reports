@@ -119,5 +119,16 @@
     "regulation_current": 5,
     "regulation_future": 5,
     "masthead_title": "플라스틱 수출길은 막히고, 리필 실험실은 열리다"
+  },
+  {
+    "number": 13,
+    "date_range": "2026.11.24~11.30",
+    "newsletter_path": "newsletter-13.html",
+    "regulation_path": "regulation-13.html",
+    "newsletter_items": 3,
+    "photo_count": 3,
+    "regulation_current": 5,
+    "regulation_future": 5,
+    "masthead_title": "플라스틱 폐기물 수출길 닫히자, 재활용 숙제가 쌓인다"
   }
 ]
