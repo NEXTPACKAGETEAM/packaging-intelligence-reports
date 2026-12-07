@@ -1,0 +1,141 @@
+{
+ "number": 14,
+ "date_range": "2026.12.01~12.07",
+ "masthead_title": "판지 공급망 갈라지고, 규제 마감일은 몰린다",
+ "summary": "이번 주는 포장 업계의 '연말 마감 시계'가 두드러졌다 — 캘리포니아 SB54는 2027년 1월 생산자책임단체(PRO) 가입 마감을 향해 가고, 중국은 플라스틱 유해물질 제한 강제표준 의견수렴을 12월 4일 마쳤다. 공급망 쪽에서는 인터내셔널페이퍼가 EMEA 판지사업을 'DS스미스'로 분사해 12월 7일 런던증권거래소에 상장시키며 지역별 재편에 나섰고, 소재 쪽에서는 암코르가 퇴비화 가능 경질 포장을 화장품 용기까지 넓히려는 초기 시도가 눈에 띈다.",
+ "reg_section_title": "연말로 몰리는 규제 마감시계",
+ "newsletter_items": [
+  {
+   "is_reg": false,
+   "flag": "🇪🇺",
+   "region": "유럽",
+   "headline": "암코르, 스위스 바이오소재 기업과 퇴비화 가능 경질 포장 공동개발",
+   "url": "https://www.packagingdive.com/news/amcor-fluidsolids-compostable-rigid-packaging-injection-molding/876071/",
+   "date": "2026-12-03",
+   "source": "Packaging Dive",
+   "img": "",
+   "tags": [
+    "유럽",
+    "S2프로토",
+    "기술혁신",
+    "지속가능"
+   ],
+   "body": "글로벌 포장기업 암코르가 스위스 소재기업 플루이드솔리즈(FluidSolids)와 손잡고 섬유 기반 바이오복합재를 사출성형 경질 포장과 뚜껑류에 적용하는 방안을 공동 모색한다. 암코르 측은 화장품 포장을 첫 상용화 분야로 검토하고 있다고 밝혔으며, 퇴비화 가능 포장이 아직 전체 포트폴리오에서는 작은 비중이라고 덧붙였다.",
+   "insight": "그래서— 퇴비화 포장이 필름 중심에서 뚜껑 같은 경질 부품까지 넓어지며, 화장품 용기 소재 선택지가 하나 더 늘었다.",
+   "source_published": "2026-12-03"
+  },
+  {
+   "is_reg": false,
+   "flag": "🌐",
+   "region": "글로벌",
+   "headline": "인터내셔널페이퍼, EMEA 판지사업 'DS스미스'로 분사 — 12월 7일 런던 상장",
+   "url": "https://www.packaginginsights.com/news/ds-smith-london-stock-exchange-spinoff.html",
+   "date": "2026-12-07",
+   "source": "Packaging Insights",
+   "img": "",
+   "tags": [
+    "글로벌",
+    "S3상용",
+    "업계공인",
+    "경쟁 추격"
+   ],
+   "body": "인터내셔널페이퍼 이사회가 EMEA 판지·포장사업을 'DS스미스(DS Smith plc)'로 분사하는 안을 승인했고, 분리·배분 절차가 12월 7일 완료되며 런던증권거래소에 상장되고 미국에서는 주식예탁증서(ADR) 형태로 거래된다. 인터내셔널페이퍼는 분사 후에도 지분 19.9%를 유지하며, 자사 주식은 12월 22일 런던 상장을 종료하고 뉴욕증권거래소 단일 상장으로 전환한다.",
+   "insight": "그래서— 글로벌 판지 공급망의 지역별 재편이 유럽 고객사의 공급 계약·가격 협상 창구에도 영향을 줄 수 있다.",
+   "event_date": "2026-12-07",
+   "source_published": "2026-11-24"
+  },
+  {
+   "is_reg": true,
+   "flag": "🇨🇳",
+   "region": "중국",
+   "headline": "중국, 플라스틱 유해물질 제한 강제표준 제정 착수 — 의견수렴 12월 4일 마감",
+   "url": "https://www.chemradar.com/en/news/detail/g67vufwehb0g",
+   "date": "2026-12-04",
+   "source": "ChemRadar",
+   "img": "",
+   "tags": [
+    "중국",
+    "S3상용",
+    "업계공인",
+    "지속가능"
+   ],
+   "body": "중국 국가시장감독관리총국(SAMR)이 플라스틱 제품에 함유된 금지·제한 물질의 허용치를 정하는 신규 강제 국가표준 제정 계획을 11월 4일 공지하고, 공공의견 수렴을 12월 4일 마감했다. 특수포장 등 기존 강제표준이 적용되는 품목은 제외되며, 그 외 대다수 플라스틱 제품이 적용 대상으로 제안됐다.",
+   "insight": "그래서— 중국 수출용 플라스틱 포장재도 조만간 유해물질 함량 기준을 새로 증명해야 할 수 있다.",
+   "event_date": "2026-12-04",
+   "source_published": "2026-11-04"
+  },
+  {
+   "is_reg": true,
+   "flag": "🇺🇸",
+   "region": "미국",
+   "headline": "캘리포니아 SB54, 2027년 1월부터 미등록 생산자 판매 금지",
+   "url": "https://www.debevoise.com/insights/publications/2026/12/extended-producer-responsibility-californias-sb-54",
+   "date": "2026-12-03",
+   "source": "Debevoise & Plimpton",
+   "img": "",
+   "tags": [
+    "미국",
+    "S3상용",
+    "업계공인",
+    "경쟁 추격"
+   ],
+   "body": "캘리포니아주 포장재 생산자책임재활용(EPR)법 SB54의 영구 시행규정이 지난 5월 1일 행정법실(OAL) 승인을 받았다. 생산자는 2027년 1월 1일까지 생산자책임단체(PRO)에 가입하지 않으면 캘리포니아 내 판매가 금지되며, 이후 2032년까지 단계적으로 강화되는 성과 기준을 충족해야 한다.",
+   "insight": "그래서— 캘리포니아에 제품을 판매하는 화장품 브랜드도 PRO 가입 여부를 연말까지 확인해야 한다.",
+   "source_published": "2026-12-03"
+  }
+ ],
+ "regulation_current": [
+  {
+   "url": "https://environment.ec.europa.eu/news/new-eu-rules-packaging-enter-application-2026-08-11_en",
+   "title": "EU PPWR, 중금속·PFAS 함유량 제한 계속 가동 중",
+   "body": "지난 8월 12일부터 발효된 EU 포장·포장폐기물규정(PPWR)의 1차 의무에 따라 포장재 내 납·카드뮴·수은·6가크롬의 총 함유량이 품목당 100mg/kg을 넘지 않아야 하며, 식품접촉 포장의 과불화화합물(PFAS) 사용도 제한된다. 12월 현재도 이 기준은 EU 역내 모든 포장재에 그대로 적용되고 있다."
+  },
+  {
+   "url": "https://www.proskauer.com/alert/extended-producer-responsibility-packaging-law-update",
+   "title": "오레곤주 EPR법, 소송 대부분 기각 — 항소심 쟁점 남아",
+   "body": "오레곤주 포장재 생산자책임재활용법(EPR)에 반발한 산업계 소송에서 연방지방법원이 지난 2월 다수의 청구를 기각했고, 법은 계속 시행되고 있다. 전미도매유통협회 등이 제기한 항소가 진행 중이며, 다음 주요 절차가 12월과 1월 사이에 예정돼 있다."
+  },
+  {
+   "url": "https://www.indianchemicalnews.com/recycling/india-mandates-40-recycled-content-in-food-packaging-29907",
+   "title": "인도, 경질 포장 재생원료 40% 함유 의무 시행 중",
+   "body": "인도는 플라스틱폐기물관리규칙 개정으로 경질포장(카테고리 I)의 재생원료 함유 의무를 올해 40%로 높였다. 지난 4월부터 식품 포장 브랜드·생산자에 적용되고 있으며, 2028년 50%, 2028년 이후 60%까지 단계적으로 강화될 예정이다."
+  },
+  {
+   "url": "https://foodpackagingforum.org/news/philippines-steps-up-enforcement-of-plastic-packaging-recovery-requirements",
+   "title": "필리핀, 포장재 EPR 미등록 기업에 경고장 — 회수목표 60%로 상향",
+   "body": "필리핀 환경당국이 포장재 생산자책임재활용(EPR) 등록 여부가 불확실한 기업 155곳에 추가로 소명요구서를 보내며 집행을 강화했다. 2026년 플라스틱 포장 회수 목표는 60%로 올라갔지만, 등록 대상으로 추정되는 약 2,130개 기업 중 절반도 안 되는 1,017개사만 프로그램에 등록한 상태다."
+  },
+  {
+   "url": "https://www.chemradar.com/en/news/detail/g67vufwehb0g",
+   "title": "중국, 플라스틱 유해물질 제한 강제표준 제정 착수 — 의견수렴 12월 4일 마감",
+   "body": "중국 SAMR이 플라스틱 제품의 금지·제한물질 허용치를 정하는 신규 강제 국가표준 제정안을 11월 4일 공지하고 12월 4일 공공의견 수렴을 마감했다. 특수포장 등 기존 강제표준 품목을 제외한 대다수 플라스틱 제품이 적용 대상이다."
+  }
+ ],
+ "regulation_future": [
+  {
+   "title": "캘리포니아 SB54, 2027년 1월부터 미등록 생산자 판매 금지",
+   "url": "https://www.debevoise.com/insights/publications/2026/12/extended-producer-responsibility-californias-sb-54",
+   "body": "캘리포니아 SB54의 영구 시행규정이 지난 5월 OAL 승인을 받았다. 생산자는 2027년 1월 1일까지 생산자책임단체(PRO)에 가입하지 않으면 캘리포니아 내 판매가 금지되며, 이후 2032년까지 단계적으로 강화되는 성과 기준을 충족해야 한다."
+  },
+  {
+   "title": "오레곤주 EPR, 대형 생산자 첫 생애주기평가 공개 12월 31일 마감",
+   "url": "https://www.oregon.gov/deq/recycling/pages/life-cycle-impact-evaluation.aspx",
+   "body": "오레곤주는 포장재 공급량 상위 25개 생산자에 한해 품목의 1%에 대한 생애주기 영향평가(LCE)를 2년마다 공개하도록 의무화했다. 해당 생산자 목록에 포함된 기업의 첫 공개 마감일은 2026년 12월 31일이다."
+  },
+  {
+   "title": "EU PPWR, 재생원료 함량 산정방법론 등 이행법 연말 기한",
+   "url": "https://green-forum.ec.europa.eu/packaging-and-packaging-waste-regulation-implementation_da",
+   "body": "EU 집행위원회는 재생원료 함량 계산·검증 방법론, 플라스틱 재활용 기술 지속가능성 기준, 제3국 재생원료 규정 동등성 평가 방법론 등 PPWR 후속 이행법을 2026년 12월 31일까지 마련할 계획이다. 업계 일각에서는 관련 이행법 2건이 2026년 4분기 중 나올 것으로 전망한다."
+  },
+  {
+   "title": "중국, 생분해 비닐봉투 표준 강화 — 2027년 1월 1일 시행",
+   "url": "https://www.caixinglobal.com/2026-01-22/china-tightens-standards-for-biodegradable-plastic-bags-102406809.html",
+   "body": "중국은 생분해 비닐봉투에 요구되는 분해율 기준을 90%로 높이는 강화된 표준을 2027년 1월 1일부터 시행한다. 기존보다 엄격해진 기준으로 저품질 생분해 제품이 시장에서 걸러질 것으로 예상된다."
+  },
+  {
+   "title": "PPWR 재질 구성 통일 라벨, 2028년 8월부터 표시 의무화",
+   "url": "https://www.coolset.com/academy/ppwr-what-companies-must-have-in-place-from-august-12-2026",
+   "body": "2028년 8월 12일부터 EU 전역의 포장재에 재질 구성과 분리배출 방법을 알리는 통일 픽토그램 라벨 표시가 의무화된다(이행법 발효 후 24개월 중 늦은 날 기준). 회원국별로 제각각이던 분리배출 표시 체계가 단일 규격으로 통합되는 것이 핵심이다."
+  }
+ ]
+}
