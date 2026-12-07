@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>포장재 인텔리전스 14호</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #FAF8F4; --ink: #17191D; --ink-soft: #4A4D55; --slate: #6B6F7B;
+  --accent: #1B4FE0; --accent-soft: #EEF2FF; --accent-line: #C9D6FB;
+  --line: #E6E4DC; --card: #FFFFFF;
+  --tag-neutral: #5B5F69; --tag-neutral-line: #DEDCD3;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14151A; --ink: #F2F1ED; --ink-soft: #C7C6C2; --slate: #93949E;
+    --accent: #6E93FF; --accent-soft: #1B2340; --accent-line: #33417A;
+    --line: #2A2B30; --card: #1B1C22;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #14151A; --ink: #F2F1ED; --ink-soft: #C7C6C2; --slate: #93949E;
+  --accent: #6E93FF; --accent-soft: #1B2340; --accent-line: #33417A;
+  --line: #2A2B30; --card: #1B1C22;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font-family: 'IBM Plex Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; padding: 0 16px; }
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 48px 80px; }
+.masthead { padding-bottom: 28px; border-bottom: 2px solid var(--ink); margin-bottom: 32px; }
+.kicker { font-size: 12px; letter-spacing: 0.22em; font-weight: 700; color: var(--accent);
+  text-transform: uppercase; margin: 0 0 14px; }
+.masthead-title { font-family: 'Noto Serif KR', serif; font-weight: 900;
+  font-size: clamp(32px, 6vw, 46px); line-height: 1.18; letter-spacing: -0.01em;
+  margin: 0 0 18px; text-wrap: balance; }
+.meta-bar { display: flex; flex-wrap: wrap; gap: 6px 0; font-size: 13px; color: var(--slate);
+  font-variant-numeric: tabular-nums; }
+.meta-bar b { color: var(--ink); font-weight: 700; }
+.meta-bar .accent { color: var(--accent); font-weight: 700; }
+.meta-sep { margin: 0 10px; color: var(--line); }
+.summary { border: 1px solid var(--accent-line); background: var(--accent-soft);
+  border-radius: 4px; padding: 22px 24px; margin-bottom: 40px; }
+.summary-label { font-size: 13px; letter-spacing: 0.1em; font-weight: 700; color: var(--accent);
+  margin: 0 0 10px; text-transform: uppercase; }
+.summary p { margin: 0; font-size: 15.5px; line-height: 1.75; color: var(--ink); }
+.section { margin-bottom: 44px; }
+.section-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 4px;
+  border-bottom: 1px solid var(--ink); padding-bottom: 10px; }
+.section-kicker { font-size: 12px; letter-spacing: 0.16em; font-weight: 700; color: var(--accent);
+  text-transform: uppercase; white-space: nowrap; }
+.section-title { font-family: 'Noto Serif KR', serif; font-weight: 700; font-size: 20px;
+  margin: 0; color: var(--ink-soft); }
+.item-grid { display: flex; flex-direction: column; }
+.item { display: grid; grid-template-columns: 168px 1fr; gap: 20px;
+  padding: 26px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: none; }
+.item-media { width: 168px; aspect-ratio: 4 / 3; border-radius: 6px; overflow: hidden;
+  background: var(--line); border: 1px solid var(--line); }
+.item-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.item:not(:has(.item-media)) { grid-template-columns: 1fr; }
+.item-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 9px; }
+.tag { font-size: 10.5px; font-weight: 700; padding: 3px 9px; border-radius: 20px;
+  white-space: nowrap; line-height: 1.5; }
+.tag-blue { border: 1px solid var(--accent-line); color: var(--accent); }
+.tag-neutral { border: 1px solid var(--tag-neutral-line); color: var(--tag-neutral); }
+a.item-headline-link, a.item-desc-link { text-decoration: none; color: inherit; }
+.item-headline { font-family: 'Noto Serif KR', serif; font-weight: 700; font-size: 17.5px;
+  line-height: 1.34; letter-spacing: -0.005em; margin: 0 0 6px; color: var(--ink); }
+a.item-headline-link:hover .item-headline { color: var(--accent); }
+.item-meta { font-size: 12px; color: var(--slate); margin-bottom: 8px; }
+.item-desc { font-size: 14px; line-height: 1.64; color: var(--ink-soft); margin: 0 0 10px; max-width: 65ch; }
+.item-insight { border-left: 3px solid var(--accent); border-radius: 0 4px 4px 0;
+  padding: 8px 14px; font-size: 13px; line-height: 1.6; color: var(--accent); background: var(--accent-soft); }
+.footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
+  font-size: 11.5px; line-height: 1.8; color: var(--slate); }
+@media (max-width: 560px) {
+  .item { grid-template-columns: 96px 1fr; gap: 14px; }
+  .item-media { width: 96px; }
+  .item-headline { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <p class="kicker">PACKAGING INTELLIGENCE · WEEKLY</p>
+    <h1 class="masthead-title">판지 공급망 갈라지고, 규제 마감일은 몰린다</h1>
+    <div class="meta-bar">
+      <span class="accent">14호</span><span class="meta-sep">·</span>
+      2026.12.01 &ndash; 12.07<span class="meta-sep">·</span>
+      신선 <b>3</b>건<span class="meta-sep">·</span>
+      규제 <span class="accent">2</span><span class="meta-sep">·</span>
+      사진 3
+    </div>
+  </header>
+
+  <div class="summary">
+    <p class="summary-label">AI 요약 노트</p>
+    <p>이번 주는 포장 업계의 &#x27;연말 마감 시계&#x27;가 두드러졌다 — 캘리포니아 SB54는 2027년 1월 생산자책임단체(PRO) 가입 마감을 향해 가고, 중국은 플라스틱 유해물질 제한 강제표준 의견수렴을 12월 4일 마쳤다. 공급망 쪽에서는 인터내셔널페이퍼가 EMEA 판지사업을 &#x27;DS스미스&#x27;로 분사해 12월 7일 런던증권거래소에 상장시키며 지역별 재편에 나섰고, 소재 쪽에서는 암코르가 퇴비화 가능 경질 포장을 화장품 용기까지 넓히려는 초기 시도가 눈에 띈다.</p>
+  </div>
+
+  <section class="section">
+    <div class="section-head">
+      <span class="section-kicker">규제 레이더 · REGULATION</span>
+      <h2 class="section-title">연말로 몰리는 규제 마감시계</h2>
+    </div>
+    <div class="item-grid"><article class="item">
+<div class="item-media"><img src="https://www.cirs-group.com/files/cnykmnz0gfsw/content/cover/2024/04/dhlg37nbzfgg.jpeg" alt="" loading="lazy"></div>
+<div class="item-body">
+<div class="item-tags"><span class="tag tag-blue">중국</span><span class="tag tag-neutral">S3상용</span><span class="tag tag-neutral">업계공인</span><span class="tag tag-blue">지속가능</span></div>
+<a class="item-headline-link" href="https://www.chemradar.com/en/news/detail/g67vufwehb0g" target="_blank" rel="noopener"><h3 class="item-headline">🇨🇳 중국 — 중국, 플라스틱 유해물질 제한 강제표준 제정 착수 — 의견수렴 12월 4일 마감</h3></a>
+<div class="item-meta"><span class="meta-date">2026-12-04</span><span class="meta-sep"> · </span>ChemRadar</div>
+<a class="item-desc-link" href="https://www.chemradar.com/en/news/detail/g67vufwehb0g" target="_blank" rel="noopener"><p class="item-desc">중국 국가시장감독관리총국(SAMR)이 플라스틱 제품에 함유된 금지·제한 물질의 허용치를 정하는 신규 강제 국가표준 제정 계획을 11월 4일 공지하고, 공공의견 수렴을 12월 4일 마감했다. 특수포장 등 기존 강제표준이 적용되는 품목은 제외되며, 그 외 대다수 플라스틱 제품이 적용 대상으로 제안됐다.</p></a>
+<div class="item-insight">그래서— 중국 수출용 플라스틱 포장재도 조만간 유해물질 함량 기준을 새로 증명해야 할 수 있다.</div>
+</div>
+</article><article class="item">
+<div class="item-media"><img src="https://www.debevoise.com/-/media/images/aboutus/social_default_image_v3.jpg?rev=e2723c5ff14b422ab8e7a6f88166ade7&amp;hash=508DABEA22BBFB7190413CC8F3EE48A7" alt="" loading="lazy"></div>
+<div class="item-body">
+<div class="item-tags"><span class="tag tag-blue">미국</span><span class="tag tag-neutral">S3상용</span><span class="tag tag-neutral">업계공인</span><span class="tag tag-neutral">경쟁 추격</span></div>
+<a class="item-headline-link" href="https://www.debevoise.com/insights/publications/2026/12/extended-producer-responsibility-californias-sb-54" target="_blank" rel="noopener"><h3 class="item-headline">🇺🇸 미국 — 캘리포니아 SB54, 2027년 1월부터 미등록 생산자 판매 금지</h3></a>
+<div class="item-meta"><span class="meta-date">2026-12-03</span><span class="meta-sep"> · </span>Debevoise &amp; Plimpton</div>
+<a class="item-desc-link" href="https://www.debevoise.com/insights/publications/2026/12/extended-producer-responsibility-californias-sb-54" target="_blank" rel="noopener"><p class="item-desc">캘리포니아주 포장재 생산자책임재활용(EPR)법 SB54의 영구 시행규정이 지난 5월 1일 행정법실(OAL) 승인을 받았다. 생산자는 2027년 1월 1일까지 생산자책임단체(PRO)에 가입하지 않으면 캘리포니아 내 판매가 금지되며, 이후 2032년까지 단계적으로 강화되는 성과 기준을 충족해야 한다.</p></a>
+<div class="item-insight">그래서— 캘리포니아에 제품을 판매하는 화장품 브랜드도 PRO 가입 여부를 연말까지 확인해야 한다.</div>
+</div>
+</article></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <span class="section-kicker">이번 주 신호 · SIGNALS</span>
+      <h2 class="section-title">그 외 혁신 신호</h2>
+    </div>
+    <div class="item-grid"><article class="item">
+<div class="item-media"><img src="https://article-cns.cnsmedia.com/articleimgs/resized_rect_newsimages/jpg/639310407986584060AdobeStock_509800698_Editorial_Use_Only.jpg" alt="" loading="lazy"></div>
+<div class="item-body">
+<div class="item-tags"><span class="tag tag-blue">글로벌</span><span class="tag tag-neutral">S3상용</span><span class="tag tag-neutral">업계공인</span><span class="tag tag-neutral">경쟁 추격</span></div>
+<a class="item-headline-link" href="https://www.packaginginsights.com/news/ds-smith-london-stock-exchange-spinoff.html" target="_blank" rel="noopener"><h3 class="item-headline">🌐 글로벌 — 인터내셔널페이퍼, EMEA 판지사업 &#x27;DS스미스&#x27;로 분사 — 12월 7일 런던 상장</h3></a>
+<div class="item-meta"><span class="meta-date">2026-12-07</span><span class="meta-sep"> · </span>Packaging Insights</div>
+<a class="item-desc-link" href="https://www.packaginginsights.com/news/ds-smith-london-stock-exchange-spinoff.html" target="_blank" rel="noopener"><p class="item-desc">인터내셔널페이퍼 이사회가 EMEA 판지·포장사업을 &#x27;DS스미스(DS Smith plc)&#x27;로 분사하는 안을 승인했고, 분리·배분 절차가 12월 7일 완료되며 런던증권거래소에 상장되고 미국에서는 주식예탁증서(ADR) 형태로 거래된다. 인터내셔널페이퍼는 분사 후에도 지분 19.9%를 유지하며, 자사 주식은 12월 22일 런던 상장을 종료하고 뉴욕증권거래소 단일 상장으로 전환한다.</p></a>
+<div class="item-insight">그래서— 글로벌 판지 공급망의 지역별 재편이 유럽 고객사의 공급 계약·가격 협상 창구에도 영향을 줄 수 있다.</div>
+</div>
+</article></div>
+  </section>
+
+  <div class="footer">exj31 Packaging Intelligence · 구글 검색 기반 신호 수집 · 발행 지난 7일 신규 · 팩트 무손실(추측 금지)</div>
+</div>
+</body>
+</html>

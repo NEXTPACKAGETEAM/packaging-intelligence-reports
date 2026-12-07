@@ -130,5 +130,16 @@
     "regulation_current": 5,
     "regulation_future": 5,
     "masthead_title": "플라스틱 폐기물 수출길 닫히자, 재활용 숙제가 쌓인다"
+  },
+  {
+    "number": 14,
+    "date_range": "2026.12.01~12.07",
+    "newsletter_path": "newsletter-14.html",
+    "regulation_path": "regulation-14.html",
+    "newsletter_items": 3,
+    "photo_count": 3,
+    "regulation_current": 5,
+    "regulation_future": 5,
+    "masthead_title": "판지 공급망 갈라지고, 규제 마감일은 몰린다"
   }
 ]

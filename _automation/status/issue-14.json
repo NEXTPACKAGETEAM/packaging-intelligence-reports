@@ -1,0 +1,27 @@
+{
+ "number": 14,
+ "ok": true,
+ "final": false,
+ "live": null,
+ "problems": [],
+ "dropped": [
+  {
+   "headline": "암코르, 스위스 바이오소재 기업과 퇴비화 가능 경질 포장 공동개발",
+   "reason": "no verifiable photo"
+  }
+ ],
+ "items": 3,
+ "photos": 3,
+ "checked_at": "2026-12-07T04:17:34.371581+00:00",
+ "entry": {
+  "number": 14,
+  "date_range": "2026.12.01~12.07",
+  "newsletter_path": "newsletter-14.html",
+  "regulation_path": "regulation-14.html",
+  "newsletter_items": 3,
+  "photo_count": 3,
+  "regulation_current": 5,
+  "regulation_future": 5,
+  "masthead_title": "판지 공급망 갈라지고, 규제 마감일은 몰린다"
+ }
+}

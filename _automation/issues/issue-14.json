@@ -6,22 +6,42 @@
  "reg_section_title": "연말로 몰리는 규제 마감시계",
  "newsletter_items": [
   {
-   "is_reg": false,
-   "flag": "🇪🇺",
-   "region": "유럽",
-   "headline": "암코르, 스위스 바이오소재 기업과 퇴비화 가능 경질 포장 공동개발",
-   "url": "https://www.packagingdive.com/news/amcor-fluidsolids-compostable-rigid-packaging-injection-molding/876071/",
-   "date": "2026-12-03",
-   "source": "Packaging Dive",
-   "img": "",
+   "is_reg": true,
+   "flag": "🇨🇳",
+   "region": "중국",
+   "headline": "중국, 플라스틱 유해물질 제한 강제표준 제정 착수 — 의견수렴 12월 4일 마감",
+   "url": "https://www.chemradar.com/en/news/detail/g67vufwehb0g",
+   "date": "2026-12-04",
+   "source": "ChemRadar",
+   "img": "https://www.cirs-group.com/files/cnykmnz0gfsw/content/cover/2024/04/dhlg37nbzfgg.jpeg",
    "tags": [
-    "유럽",
-    "S2프로토",
-    "기술혁신",
+    "중국",
+    "S3상용",
+    "업계공인",
     "지속가능"
    ],
-   "body": "글로벌 포장기업 암코르가 스위스 소재기업 플루이드솔리즈(FluidSolids)와 손잡고 섬유 기반 바이오복합재를 사출성형 경질 포장과 뚜껑류에 적용하는 방안을 공동 모색한다. 암코르 측은 화장품 포장을 첫 상용화 분야로 검토하고 있다고 밝혔으며, 퇴비화 가능 포장이 아직 전체 포트폴리오에서는 작은 비중이라고 덧붙였다.",
-   "insight": "그래서— 퇴비화 포장이 필름 중심에서 뚜껑 같은 경질 부품까지 넓어지며, 화장품 용기 소재 선택지가 하나 더 늘었다.",
+   "body": "중국 국가시장감독관리총국(SAMR)이 플라스틱 제품에 함유된 금지·제한 물질의 허용치를 정하는 신규 강제 국가표준 제정 계획을 11월 4일 공지하고, 공공의견 수렴을 12월 4일 마감했다. 특수포장 등 기존 강제표준이 적용되는 품목은 제외되며, 그 외 대다수 플라스틱 제품이 적용 대상으로 제안됐다.",
+   "insight": "그래서— 중국 수출용 플라스틱 포장재도 조만간 유해물질 함량 기준을 새로 증명해야 할 수 있다.",
+   "event_date": "2026-12-04",
+   "source_published": null
+  },
+  {
+   "is_reg": true,
+   "flag": "🇺🇸",
+   "region": "미국",
+   "headline": "캘리포니아 SB54, 2027년 1월부터 미등록 생산자 판매 금지",
+   "url": "https://www.debevoise.com/insights/publications/2026/12/extended-producer-responsibility-californias-sb-54",
+   "date": "2026-12-03",
+   "source": "Debevoise & Plimpton",
+   "img": "https://www.debevoise.com/-/media/images/aboutus/social_default_image_v3.jpg?rev=e2723c5ff14b422ab8e7a6f88166ade7&hash=508DABEA22BBFB7190413CC8F3EE48A7",
+   "tags": [
+    "미국",
+    "S3상용",
+    "업계공인",
+    "경쟁 추격"
+   ],
+   "body": "캘리포니아주 포장재 생산자책임재활용(EPR)법 SB54의 영구 시행규정이 지난 5월 1일 행정법실(OAL) 승인을 받았다. 생산자는 2027년 1월 1일까지 생산자책임단체(PRO)에 가입하지 않으면 캘리포니아 내 판매가 금지되며, 이후 2032년까지 단계적으로 강화되는 성과 기준을 충족해야 한다.",
+   "insight": "그래서— 캘리포니아에 제품을 판매하는 화장품 브랜드도 PRO 가입 여부를 연말까지 확인해야 한다.",
    "source_published": "2026-12-03"
   },
   {
@@ -32,7 +52,7 @@
    "url": "https://www.packaginginsights.com/news/ds-smith-london-stock-exchange-spinoff.html",
    "date": "2026-12-07",
    "source": "Packaging Insights",
-   "img": "",
+   "img": "https://article-cns.cnsmedia.com/articleimgs/resized_rect_newsimages/jpg/639310407986584060AdobeStock_509800698_Editorial_Use_Only.jpg",
    "tags": [
     "글로벌",
     "S3상용",
@@ -42,46 +62,7 @@
    "body": "인터내셔널페이퍼 이사회가 EMEA 판지·포장사업을 'DS스미스(DS Smith plc)'로 분사하는 안을 승인했고, 분리·배분 절차가 12월 7일 완료되며 런던증권거래소에 상장되고 미국에서는 주식예탁증서(ADR) 형태로 거래된다. 인터내셔널페이퍼는 분사 후에도 지분 19.9%를 유지하며, 자사 주식은 12월 22일 런던 상장을 종료하고 뉴욕증권거래소 단일 상장으로 전환한다.",
    "insight": "그래서— 글로벌 판지 공급망의 지역별 재편이 유럽 고객사의 공급 계약·가격 협상 창구에도 영향을 줄 수 있다.",
    "event_date": "2026-12-07",
-   "source_published": "2026-11-24"
-  },
-  {
-   "is_reg": true,
-   "flag": "🇨🇳",
-   "region": "중국",
-   "headline": "중국, 플라스틱 유해물질 제한 강제표준 제정 착수 — 의견수렴 12월 4일 마감",
-   "url": "https://www.chemradar.com/en/news/detail/g67vufwehb0g",
-   "date": "2026-12-04",
-   "source": "ChemRadar",
-   "img": "",
-   "tags": [
-    "중국",
-    "S3상용",
-    "업계공인",
-    "지속가능"
-   ],
-   "body": "중국 국가시장감독관리총국(SAMR)이 플라스틱 제품에 함유된 금지·제한 물질의 허용치를 정하는 신규 강제 국가표준 제정 계획을 11월 4일 공지하고, 공공의견 수렴을 12월 4일 마감했다. 특수포장 등 기존 강제표준이 적용되는 품목은 제외되며, 그 외 대다수 플라스틱 제품이 적용 대상으로 제안됐다.",
-   "insight": "그래서— 중국 수출용 플라스틱 포장재도 조만간 유해물질 함량 기준을 새로 증명해야 할 수 있다.",
-   "event_date": "2026-12-04",
-   "source_published": "2026-11-04"
-  },
-  {
-   "is_reg": true,
-   "flag": "🇺🇸",
-   "region": "미국",
-   "headline": "캘리포니아 SB54, 2027년 1월부터 미등록 생산자 판매 금지",
-   "url": "https://www.debevoise.com/insights/publications/2026/12/extended-producer-responsibility-californias-sb-54",
-   "date": "2026-12-03",
-   "source": "Debevoise & Plimpton",
-   "img": "",
-   "tags": [
-    "미국",
-    "S3상용",
-    "업계공인",
-    "경쟁 추격"
-   ],
-   "body": "캘리포니아주 포장재 생산자책임재활용(EPR)법 SB54의 영구 시행규정이 지난 5월 1일 행정법실(OAL) 승인을 받았다. 생산자는 2027년 1월 1일까지 생산자책임단체(PRO)에 가입하지 않으면 캘리포니아 내 판매가 금지되며, 이후 2032년까지 단계적으로 강화되는 성과 기준을 충족해야 한다.",
-   "insight": "그래서— 캘리포니아에 제품을 판매하는 화장품 브랜드도 PRO 가입 여부를 연말까지 확인해야 한다.",
-   "source_published": "2026-12-03"
+   "source_published": "2026-11-23"
   }
  ],
  "regulation_current": [
