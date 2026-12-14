@@ -1,8 +1,8 @@
 {
  "number": 15,
  "ok": true,
- "final": false,
- "live": null,
+ "final": true,
+ "live": true,
  "problems": [],
  "dropped": [
   {
