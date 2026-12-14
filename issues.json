@@ -141,5 +141,16 @@
     "regulation_current": 5,
     "regulation_future": 5,
     "masthead_title": "판지 공급망 갈라지고, 규제 마감일은 몰린다"
+  },
+  {
+    "number": 15,
+    "date_range": "2026.12.08~12.14",
+    "newsletter_path": "newsletter-15.html",
+    "regulation_path": "regulation-15.html",
+    "newsletter_items": 2,
+    "photo_count": 2,
+    "regulation_current": 5,
+    "regulation_future": 5,
+    "masthead_title": "재생원료 20%, 포장업계의 새 표준선"
   }
 ]

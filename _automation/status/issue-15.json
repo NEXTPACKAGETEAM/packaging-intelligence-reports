@@ -1,0 +1,35 @@
+{
+ "number": 15,
+ "ok": true,
+ "final": false,
+ "live": null,
+ "problems": [],
+ "dropped": [
+  {
+   "headline": "유연포장 '10대 동향' — 재활용성, 올해 전환점 눈앞",
+   "reason": "no verifiable photo"
+  },
+  {
+   "headline": "PureCycle·IPL Schoeller, 재생 PP 20% 식품용기 'SnapPack Square EVO' 출시",
+   "reason": "no verifiable photo"
+  },
+  {
+   "headline": "태국 SCGP, 2032년까지 650억 바트 투자 '비전 2032' 발표",
+   "reason": "no verifiable photo"
+  }
+ ],
+ "items": 2,
+ "photos": 2,
+ "checked_at": "2026-12-14T04:19:29.772084+00:00",
+ "entry": {
+  "number": 15,
+  "date_range": "2026.12.08~12.14",
+  "newsletter_path": "newsletter-15.html",
+  "regulation_path": "regulation-15.html",
+  "newsletter_items": 2,
+  "photo_count": 2,
+  "regulation_current": 5,
+  "regulation_future": 5,
+  "masthead_title": "재생원료 20%, 포장업계의 새 표준선"
+ }
+}

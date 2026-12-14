@@ -7,31 +7,13 @@
  "newsletter_items": [
   {
    "is_reg": false,
-   "flag": "🌐",
-   "region": "글로벌",
-   "headline": "유연포장 '10대 동향' — 재활용성, 올해 전환점 눈앞",
-   "url": "https://www.packagingdigest.com/flexible-packaging/10-noteworthy-developments-in-flexible-packaging",
-   "date": "2026-12-08",
-   "source": "Packaging Digest",
-   "img": "",
-   "tags": [
-    "글로벌",
-    "S3상용",
-    "기술혁신",
-    "지속가능"
-   ],
-   "body": "Packaging Digest가 12월 8일 발표한 연례 결산에서 2026년 유연포장 업계는 필름·파우치의 재활용성을 높이는 데 집중했다고 밝혔다. 파우치형 큐빅 포맷 'Pouch3'가 미국 유연포장협회(FPA) 2026 어워드 최고상을 받았고, 모노머티리얼 스파우트·피트먼트와 혼합소재 필름을 세척·재생하는 기술이 현장에 속속 적용되고 있다.",
-   "insight": "그래서— 유연포장은 '수거만 되면 재활용 가능하다'는 말에서 '현장에서 실제로 재생된다'는 증거로 넘어가고 있다."
-  },
-  {
-   "is_reg": false,
    "flag": "🇪🇺",
    "region": "유럽",
    "headline": "파리 패키징 위크, 2027 이노베이션 어워드 파이널리스트 발표",
    "url": "https://www.premiumbeautynews.com/en/paris-packaging-week-unveils-the,28675",
    "date": "2026-12-10",
    "source": "Premium Beauty News",
-   "img": "",
+   "img": "https://www.premiumbeautynews.com/IMG/logo/siteon0.jpg?1582286458",
    "tags": [
     "유럽",
     "S3상용",
@@ -40,7 +22,8 @@
    ],
    "body": "파리 패키징 위크가 12월 10일 '2027 이노베이션 어워드' 파이널리스트를 발표했다. 향수·뷰티(PCD), 와인·주류(PLD), 에어로졸·디스펜싱(ADF), 프리미엄·럭셔리(Packaging Première) 4개 부문에서 총 453개 응모작 중 선정됐으며, 로레알의 '아르마니 립 마에스트로'가 PCD 부문 파이널리스트에 올랐다. 최종 수상작은 2027년 2월 2일 시상식에서 공개된다.",
    "insight": "그래서— 유럽 뷰티 패키징의 '다음 1년' 흐름을 가장 먼저 엿볼 수 있는 단서가 나왔다.",
-   "event_date": "2026-12-10"
+   "event_date": "2026-12-10",
+   "source_published": "2026-12-10"
   },
   {
    "is_reg": false,
@@ -50,7 +33,7 @@
    "url": "https://www.segye.com/newsView/20261209504894",
    "date": "2026-12-09",
    "source": "세계일보",
-   "img": "",
+   "img": "https://www.segye.com/content/image/2026/12/09/20261209504902.JPG",
    "tags": [
     "한국",
     "S3상용",
@@ -58,43 +41,8 @@
     "사용성"
    ],
    "body": "세포랩이 12월 9일 고객이 반납한 화장품 공병 1만2,366개를 활용해 서울 삼성동 무역센터 앞 광장에 '에코 크리스마스 트리'를 조성했다고 밝혔다. 트리는 이달 27일까지 전시되며, 브랜드의 공병 수거·재활용 캠페인을 알리는 상징물로 쓰인다.",
-   "insight": "그래서— 화장품 공병 회수 캠페인이 매장 안내문을 넘어 '숫자로 보여주는 성과'로 진화하고 있다."
-  },
-  {
-   "is_reg": true,
-   "flag": "🇺🇸",
-   "region": "미국",
-   "headline": "PureCycle·IPL Schoeller, 재생 PP 20% 식품용기 'SnapPack Square EVO' 출시",
-   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2864377-purecycle-ipl-launch-food-grade-containers",
-   "date": "2026-12-08",
-   "source": "Argus Media",
-   "img": "",
-   "tags": [
-    "미국",
-    "S3상용",
-    "기술혁신",
-    "지속가능"
-   ],
-   "body": "PureCycle Technologies와 IPL Schoeller가 12월 8일, 재생 폴리프로필렌(rPP)을 20% 함유한 투명 식품용기 'SnapPack Square EVO'를 공개했다. 추가 사이즈·포맷이 뒤따를 예정이며, 뉴저지주 재생원료 함량법 등 미국 주(州)별 규정에 대응하는 제품으로 소개됐다.",
-   "insight": "그래서— 주마다 재생원료 함량 기준이 달라도, 공급사들은 이미 '재생 PP 20%'를 선제적 표준 스펙으로 맞추고 있다."
-  },
-  {
-   "is_reg": false,
-   "flag": "🌏",
-   "region": "아세안",
-   "headline": "태국 SCGP, 2032년까지 650억 바트 투자 '비전 2032' 발표",
-   "url": "https://www.thailand-business-news.com/news/345044-scgp-unveils-vision-2032-with-65-billion-baht-investment-to-shift-from-manufacturer-to-solutions-partner",
-   "date": "2026-12-11",
-   "source": "Thailand Business News",
-   "img": "",
-   "tags": [
-    "아세안",
-    "S3상용",
-    "경쟁 추격",
-    "지속가능"
-   ],
-   "body": "태국 SCGP가 12월 11일 2032년까지 650억 바트를 투자하는 '비전 2032'를 발표하며 단순 제조사에서 '솔루션 파트너'로 전환하겠다고 밝혔다. 베트남·태국을 '가속 성장' 거점으로 지정해 경질·유연 포장재 증설을 추진하고, 인도네시아에서는 인수합병 기회를 모색한다.",
-   "insight": "그래서— 동남아 포장재 공급망의 무게중심이 '저가 생산'에서 '종합 솔루션 제공'으로 옮겨가고 있다."
+   "insight": "그래서— 화장품 공병 회수 캠페인이 매장 안내문을 넘어 '숫자로 보여주는 성과'로 진화하고 있다.",
+   "source_published": "2026-12-09"
   }
  ],
  "regulation_current": [
