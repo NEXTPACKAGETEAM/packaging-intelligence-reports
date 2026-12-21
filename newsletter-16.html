@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>포장재 인텔리전스 16호</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #FAF8F4; --ink: #17191D; --ink-soft: #4A4D55; --slate: #6B6F7B;
+  --accent: #1B4FE0; --accent-soft: #EEF2FF; --accent-line: #C9D6FB;
+  --line: #E6E4DC; --card: #FFFFFF;
+  --tag-neutral: #5B5F69; --tag-neutral-line: #DEDCD3;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14151A; --ink: #F2F1ED; --ink-soft: #C7C6C2; --slate: #93949E;
+    --accent: #6E93FF; --accent-soft: #1B2340; --accent-line: #33417A;
+    --line: #2A2B30; --card: #1B1C22;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #14151A; --ink: #F2F1ED; --ink-soft: #C7C6C2; --slate: #93949E;
+  --accent: #6E93FF; --accent-soft: #1B2340; --accent-line: #33417A;
+  --line: #2A2B30; --card: #1B1C22;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font-family: 'IBM Plex Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; padding: 0 16px; }
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 48px 80px; }
+.masthead { padding-bottom: 28px; border-bottom: 2px solid var(--ink); margin-bottom: 32px; }
+.kicker { font-size: 12px; letter-spacing: 0.22em; font-weight: 700; color: var(--accent);
+  text-transform: uppercase; margin: 0 0 14px; }
+.masthead-title { font-family: 'Noto Serif KR', serif; font-weight: 900;
+  font-size: clamp(32px, 6vw, 46px); line-height: 1.18; letter-spacing: -0.01em;
+  margin: 0 0 18px; text-wrap: balance; }
+.meta-bar { display: flex; flex-wrap: wrap; gap: 6px 0; font-size: 13px; color: var(--slate);
+  font-variant-numeric: tabular-nums; }
+.meta-bar b { color: var(--ink); font-weight: 700; }
+.meta-bar .accent { color: var(--accent); font-weight: 700; }
+.meta-sep { margin: 0 10px; color: var(--line); }
+.summary { border: 1px solid var(--accent-line); background: var(--accent-soft);
+  border-radius: 4px; padding: 22px 24px; margin-bottom: 40px; }
+.summary-label { font-size: 13px; letter-spacing: 0.1em; font-weight: 700; color: var(--accent);
+  margin: 0 0 10px; text-transform: uppercase; }
+.summary p { margin: 0; font-size: 15.5px; line-height: 1.75; color: var(--ink); }
+.section { margin-bottom: 44px; }
+.section-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 4px;
+  border-bottom: 1px solid var(--ink); padding-bottom: 10px; }
+.section-kicker { font-size: 12px; letter-spacing: 0.16em; font-weight: 700; color: var(--accent);
+  text-transform: uppercase; white-space: nowrap; }
+.section-title { font-family: 'Noto Serif KR', serif; font-weight: 700; font-size: 20px;
+  margin: 0; color: var(--ink-soft); }
+.item-grid { display: flex; flex-direction: column; }
+.item { display: grid; grid-template-columns: 168px 1fr; gap: 20px;
+  padding: 26px 0; border-bottom: 1px solid var(--line); }
+.item:last-child { border-bottom: none; }
+.item-media { width: 168px; aspect-ratio: 4 / 3; border-radius: 6px; overflow: hidden;
+  background: var(--line); border: 1px solid var(--line); }
+.item-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.item:not(:has(.item-media)) { grid-template-columns: 1fr; }
+.item-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 9px; }
+.tag { font-size: 10.5px; font-weight: 700; padding: 3px 9px; border-radius: 20px;
+  white-space: nowrap; line-height: 1.5; }
+.tag-blue { border: 1px solid var(--accent-line); color: var(--accent); }
+.tag-neutral { border: 1px solid var(--tag-neutral-line); color: var(--tag-neutral); }
+a.item-headline-link, a.item-desc-link { text-decoration: none; color: inherit; }
+.item-headline { font-family: 'Noto Serif KR', serif; font-weight: 700; font-size: 17.5px;
+  line-height: 1.34; letter-spacing: -0.005em; margin: 0 0 6px; color: var(--ink); }
+a.item-headline-link:hover .item-headline { color: var(--accent); }
+.item-meta { font-size: 12px; color: var(--slate); margin-bottom: 8px; }
+.item-desc { font-size: 14px; line-height: 1.64; color: var(--ink-soft); margin: 0 0 10px; max-width: 65ch; }
+.item-insight { border-left: 3px solid var(--accent); border-radius: 0 4px 4px 0;
+  padding: 8px 14px; font-size: 13px; line-height: 1.6; color: var(--accent); background: var(--accent-soft); }
+.footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
+  font-size: 11.5px; line-height: 1.8; color: var(--slate); }
+@media (max-width: 560px) {
+  .item { grid-template-columns: 96px 1fr; gap: 14px; }
+  .item-media { width: 96px; }
+  .item-headline { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <p class="kicker">PACKAGING INTELLIGENCE · WEEKLY</p>
+    <h1 class="masthead-title">인수합병 바람 속, 포장 규제는 2027년을 겨눈다</h1>
+    <div class="meta-bar">
+      <span class="accent">16호</span><span class="meta-sep">·</span>
+      2026.12.15 &ndash; 12.21<span class="meta-sep">·</span>
+      신선 <b>3</b>건<span class="meta-sep">·</span>
+      규제 <span class="accent">2</span><span class="meta-sep">·</span>
+      사진 3
+    </div>
+  </header>
+
+  <div class="summary">
+    <p class="summary-label">AI 요약 노트</p>
+    <p>이번 주는 포장업계의 &#x27;자본&#x27;과 &#x27;규제&#x27;가 동시에 움직였다 — 화장품·제약 용기 전문기업 게레스하이머가 사모펀드 인수설을 공식 확인했고, 미국은 생산자책임재활용(EPR)법이 34개 주 150건으로 늘며 2027년 전면 시행을 앞두게 됐다. EU에서는 순환경제법(Circular Economy Act)이 PPWR 일부 조항을 다시 손보면서 EPR 적용 범위가 넓어질 조짐을 보였다. 소재 쪽에서는 NatureWorks가 바이오플라스틱 Ingeo의 가정용 퇴비화 인증을 처음 획득하며 코팅지·식품서비스 포장의 탈플라스틱 가능성을 넓혔다.</p>
+  </div>
+
+  <section class="section">
+    <div class="section-head">
+      <span class="section-kicker">규제 레이더 · REGULATION</span>
+      <h2 class="section-title">美 EPR 150건 돌파, 다음 관문은 2027년</h2>
+    </div>
+    <div class="item-grid"><article class="item">
+<div class="item-media"><img src="https://resource-recycling.com/wp-content/uploads/2025/11/UK-grocery_Tartezy_shutterstock.jpg" alt="" loading="lazy"></div>
+<div class="item-body">
+<div class="item-tags"><span class="tag tag-blue">미국</span><span class="tag tag-neutral">S3상용</span><span class="tag tag-neutral">업계공인</span><span class="tag tag-blue">지속가능</span></div>
+<a class="item-headline-link" href="https://resource-recycling.com/policy-now/2026/12/16/epr-enters-2027-at-full-flow/" target="_blank" rel="noopener"><h3 class="item-headline">🇺🇸 미국 — 美 EPR법 150건 돌파, 2027년 전면가동 앞둬</h3></a>
+<div class="item-meta"><span class="meta-date">2026-12-16</span><span class="meta-sep"> · </span>Resource Recycling</div>
+<a class="item-desc-link" href="https://resource-recycling.com/policy-now/2026/12/16/epr-enters-2027-at-full-flow/" target="_blank" rel="noopener"><p class="item-desc">미국은 2026년 말 기준 34개 주, 22개 품목에 걸쳐 150건의 생산자책임재활용(EPR)법을 보유하게 됐다고 Resource Recycling이 12월 16일 보도했다. 오리건·콜로라도 등에서는 첫 생산자 분담금 납부가 시작되며 법이 실제로 돈을 거둬들이는 단계에 들어섰고, 캘리포니아는 섬유 포장에 EPR을 적용한 첫 주(州)가 됐다. 업계 단체인 Product Stewardship Institute는 2027년에도 신규 입법이 이어질 것으로 전망했다.</p></a>
+<div class="item-insight">그래서— &#x27;법 제정&#x27;의 시대에서 &#x27;수수료 징수&#x27;의 시대로 넘어가며, 공급업체가 실제 비용을 체감하는 시점이 코앞으로 다가왔다.</div>
+</div>
+</article><article class="item">
+<div class="item-media"><img src="https://storage.ghost.io/c/61/60/61607b5b-1c0b-4249-a886-4bc4c284c107/content/images/2026/12/PE_Commission_PNG.png" alt="" loading="lazy"></div>
+<div class="item-body">
+<div class="item-tags"><span class="tag tag-blue">유럽</span><span class="tag tag-neutral">S3상용</span><span class="tag tag-neutral">업계공인</span><span class="tag tag-neutral">경쟁 추격</span></div>
+<a class="item-headline-link" href="https://www.packagingeurope.com/how-will-the-circular-economy-act-affect-the-ppwr/" target="_blank" rel="noopener"><h3 class="item-headline">🇪🇺 유럽 — EU 순환경제법, PPWR 조항 다시 손본다</h3></a>
+<div class="item-meta"><span class="meta-date">2026-12-17</span><span class="meta-sep"> · </span>Packaging Europe</div>
+<a class="item-desc-link" href="https://www.packagingeurope.com/how-will-the-circular-economy-act-affect-the-ppwr/" target="_blank" rel="noopener"><p class="item-desc">유럽연합 집행위원회가 순환경제법(Circular Economy Act)의 신규 요건에 맞춰 포장·포장폐기물규정(PPWR)의 일부 조항을 수정했다고 Packaging Europe이 12월 17일 보도했다. 순환경제법은 PPWR이 정의한 포장재뿐 아니라 특정 일회용 플라스틱 제품까지 생산자책임재활용(EPR) 적용 대상에 포함시키는 내용을 담고 있다.</p></a>
+<div class="item-insight">그래서— PPWR이 자리잡기도 전에 상위 법이 적용 범위를 다시 넓히면서, 기업들은 또 한 번 대응 범위를 다시 그려야 하는 처지에 놓였다.</div>
+</div>
+</article></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <span class="section-kicker">이번 주 신호 · SIGNALS</span>
+      <h2 class="section-title">그 외 혁신 신호</h2>
+    </div>
+    <div class="item-grid"><article class="item">
+<div class="item-media"><img src="https://image.bastillepost.com/640x/wp-content/uploads/global/2026/12/6e5e3c8112ee4bc7bcb06696422aa911_UPDATEDPRIMG_FB.jpg" alt="" loading="lazy"></div>
+<div class="item-body">
+<div class="item-tags"><span class="tag tag-blue">글로벌</span><span class="tag tag-neutral">S2프로토</span><span class="tag tag-neutral">기술혁신</span><span class="tag tag-blue">지속가능</span></div>
+<a class="item-headline-link" href="https://www.bastillepost.com/global/article/6468654-natureworks-achieves-first-bpi-home-compostability-certifications-for-ingeo-pla" target="_blank" rel="noopener"><h3 class="item-headline">🌐 글로벌 — NatureWorks Ingeo, 가정용 퇴비화 인증 첫 획득</h3></a>
+<div class="item-meta"><span class="meta-date">2026-12-17</span><span class="meta-sep"> · </span>Bastille Post</div>
+<a class="item-desc-link" href="https://www.bastillepost.com/global/article/6468654-natureworks-achieves-first-bpi-home-compostability-certifications-for-ingeo-pla" target="_blank" rel="noopener"><p class="item-desc">바이오폴리머 기업 NatureWorks가 PLA 소재 Ingeo의 익스텐드(Extend) 1104·1106 등급에 대해 미국 생분해성제품연구소(BPI)로부터 가정용·산업용 퇴비화 인증을 모두 받았다고 12월 17일 밝혔다. 회사는 이번이 자사 최초의 가정용 퇴비화 인증이라며, 코팅 성능이나 가공 효율을 희생하지 않고도 가정용에서 분해되는 종이 코팅재·식품서비스 포장을 개발할 길이 열렸다고 설명했다.</p></a>
+<div class="item-insight">그래서— 그동안 산업용 퇴비화 시설에서만 분해되던 바이오플라스틱이 &#x27;집에서도 분해되는 소재&#x27;로 올라서면서, 1회용 종이컵·테이크아웃 포장의 탈플라스틱 옵션이 넓어졌다.</div>
+</div>
+</article></div>
+  </section>
+
+  <div class="footer">exj31 Packaging Intelligence · 구글 검색 기반 신호 수집 · 발행 지난 7일 신규 · 팩트 무손실(추측 금지)</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+ "number": 16,
+ "ok": true,
+ "final": false,
+ "live": null,
+ "problems": [],
+ "dropped": [
+  {
+   "headline": "게레스하이머, 사모펀드 인수설 공식 확인",
+   "reason": "no verifiable photo"
+  }
+ ],
+ "items": 3,
+ "photos": 3,
+ "checked_at": "2026-12-21T04:16:35.886293+00:00",
+ "entry": {
+  "number": 16,
+  "date_range": "2026.12.15~12.21",
+  "newsletter_path": "newsletter-16.html",
+  "regulation_path": "regulation-16.html",
+  "newsletter_items": 3,
+  "photo_count": 3,
+  "regulation_current": 5,
+  "regulation_future": 5,
+  "masthead_title": "인수합병 바람 속, 포장 규제는 2027년을 겨눈다"
+ }
+}

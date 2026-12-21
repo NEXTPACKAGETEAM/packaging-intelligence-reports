@@ -152,5 +152,16 @@
     "regulation_current": 5,
     "regulation_future": 5,
     "masthead_title": "재생원료 20%, 포장업계의 새 표준선"
+  },
+  {
+    "number": 16,
+    "date_range": "2026.12.15~12.21",
+    "newsletter_path": "newsletter-16.html",
+    "regulation_path": "regulation-16.html",
+    "newsletter_items": 3,
+    "photo_count": 3,
+    "regulation_current": 5,
+    "regulation_future": 5,
+    "masthead_title": "인수합병 바람 속, 포장 규제는 2027년을 겨눈다"
   }
 ]
